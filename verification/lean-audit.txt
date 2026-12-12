@@ -1,0 +1,40 @@
+AxiomII.conjecture_9_3 {n : ℕ} {π : List ℕ} (hπ : π ∈ permWords n) : (List.fiberMatchingPolynomial ℝ π).IsLogConcave
+AxiomII.peak_coeff_strong {n : ℕ} {π : List ℕ} (hπ : π ∈ permWords n) (k j : ℕ) (hj : 0 < j) :
+  (if j ≤ k then (List.fiberMatchingPolynomial ℝ π).coeff (k - j) else 0) *
+        (List.fiberMatchingPolynomial ℝ π).coeff (k + j) +
+      (List.fiberMatchingPolynomial ℝ π).coeff k ≤
+    (List.fiberMatchingPolynomial ℝ π).coeff k ^ 2
+'AxiomII.conjecture_9_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.peak_coeff_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.admissibleCount_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.signedFeasibility_of_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.Euler.isolated_tour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.SignedTour.units_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.Counting.midpoint_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.Counting.flows_card_le_of_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.Midpoint.card_pairsAt_eq_boxFlows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.Midpoint.card_points_symmetric_strong_binary_stat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.ForestMatrix.solutionEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.forestEncodingEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.coeff_fiberMatchingPolynomial_admissibleCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.admissibleCount_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.ForestMatrix.weighted_forest_stratum_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.ordinary_peak_isLogConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.peak_coeff_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.ForestMatrix.matchingWeights_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.Counting.vectorFlows_card_le_of_signedFeasibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.VectorPolynomial.vectorPairsAt_le_of_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.VectorPolynomial.coeff_generating_symmetric_of_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomII.WeightedMatrix.solutionEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.weightedAt_eq_peakDescentCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.peakDescent_coeffwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.peakWeightedDescent_isLogConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.deformedNarayanaSum_isLogConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.restrictedDeformedNarayana_isLogConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.WeightedNarayana.peak_hasNoInternalZeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.WeightedNarayana.noInternalZeros_deformed_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomII.WeightedNarayana.noInternalZeros_restricted_deformed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

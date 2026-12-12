@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata below."
+title: "Log-Concavity of Peak Polynomials in Stack-Sorting Fibers: A Proof of Defant’s Conjecture"
+type: software
+authors:
+  - name: "The Blank Beyond"
+version: "1.0.0"
+abstract: >-
+  A proof of log-concavity for the peak polynomials of stack-sorting fibers,
+  with a stronger matching coefficient inequality and a Lean 4 formalization.
+keywords:
+  - stack sorting
+  - peak polynomials
+  - log-concavity
+  - signed incidence matrices
+  - formal proof

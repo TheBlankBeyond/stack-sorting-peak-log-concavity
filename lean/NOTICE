@@ -1,0 +1,9 @@
+The Lean overlay uses LogNarayana by Axiom Math.
+LogNarayana copyright (c) 2026 Axiom Math.
+The upstream release is under the Apache License, Version 2.0; its license text
+is included in LICENSE.
+
+The overlay includes modified and new proofs. The Apache-attributed files and
+their upstream source paths are identified in UPSTREAM_MODIFICATIONS.md and
+in the headers of those files. The upstream sources are fetched separately;
+the overlay does not replace or modify them.
