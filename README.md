@@ -45,7 +45,7 @@ The standard Mathlib cache and the official Lean toolchain are build inputs. The
 
 ## Citation and reuse
 
-Citation metadata is in [CITATION.cff](CITATION.cff). The manuscript and original documentation are available under [CC BY 4.0](LICENSE). Original independently licensable code is under the [MIT License](LICENSE-CODE). Upstream-derived material and dependencies retain their own terms, including Apache 2.0 as described in [ATTRIBUTION.md](ATTRIBUTION.md).
+Cite version 1.0.0 using the [Zenodo preprint DOI](https://doi.org/10.5281/zenodo.25142286). The [concept DOI](https://doi.org/10.5281/zenodo.25142285) identifies all versions. Machine-readable citation metadata is in [CITATION.cff](CITATION.cff). The manuscript and original documentation are available under [CC BY 4.0](LICENSE). Original independently licensable code is under the [MIT License](LICENSE-CODE). Upstream-derived material and dependencies retain their own terms, including Apache 2.0 as described in [ATTRIBUTION.md](ATTRIBUTION.md).
 
 ## Reporting a correction
 

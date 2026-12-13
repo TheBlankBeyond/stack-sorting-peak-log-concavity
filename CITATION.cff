@@ -14,3 +14,13 @@ keywords:
   - log-concavity
   - signed incidence matrices
   - formal proof
+
+preferred-citation:
+  type: article
+  title: "Log-Concavity of Peak Polynomials in Stack-Sorting Fibers: A Proof of Defant’s Conjecture"
+  authors:
+    - name: "The Blank Beyond"
+  year: 2026
+  version: "1.0.0"
+  doi: "10.5281/zenodo.25142286"
+  url: "https://zenodo.org/records/25142286"
